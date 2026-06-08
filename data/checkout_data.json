@@ -1,0 +1,10 @@
+[
+  {
+    "customer": {"first_name": "Aisha", "last_name": "Khan", "postal_code": "94107"},
+    "products": ["Sauce Labs Backpack", "Sauce Labs Bike Light"]
+  },
+  {
+    "customer": {"first_name": "Omar", "last_name": "Haddad", "postal_code": "00000"},
+    "products": ["Sauce Labs Fleece Jacket"]
+  }
+]
